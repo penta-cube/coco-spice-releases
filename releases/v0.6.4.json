@@ -1,0 +1,41 @@
+{
+  "version": "v0.6.4",
+  "source_repository": "penta-cube/coco-spice",
+  "source_sha": "6bb9b31c3c71fbf390a34a6a140e5491e5dcb94f",
+  "schematic_model_sha": "89fc81dbf559d798d18894f2cf5ef98bfda961f9",
+  "source_ref": "main",
+  "platforms": [
+    "windows-x64"
+  ],
+  "validation": "cargo test --locked; cargo build --release --locked; CLI --help; bundled CLI --help; ngspice 46 batch simulation",
+  "test_counts": [
+    [
+      "197",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "assets": [
+    {
+      "name": "coco-spice-windows-x64.exe",
+      "bytes": 3249664,
+      "sha256": "8829f9b1df3a6a7162d381b6cf0a8095bdea77e799fcbd9335e34229e18c8c78"
+    },
+    {
+      "name": "coco-spice-windows-x64.zip",
+      "bytes": 5600877,
+      "sha256": "edbc7c29a4fcd70f651cb91171a1a5d4304c92e9b13ecda6a2e4928441860db6"
+    }
+  ],
+  "runtime_repository_sha": "da4659bd597884506e88ccb4b3eea5645b640379"
+}
